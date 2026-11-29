@@ -6,6 +6,8 @@ AuthorWebSite: https://github.com/xxxb-g/
 WebSite: https://pirna800.de
 SourceCode: https://github.com/xxxb-g/Pirna800Android
 IssueTracker: https://github.com/xxxb-g/Pirna800Android/issues
+RepoType: git
+Repo: https://github.com/xxxb-g/Pirna800Android.git
 
 AutoName: Pirna 800
 
@@ -17,3 +19,5 @@ Description: >
 
 CurrentVersion: 1.1.4
 CurrentVersionCode: 3
+UpdateCheckMode: Tags
+UpdateCheckData: app/build.gradle.kts|versionCode *= *([0-9]+)|app/build.gradle.kts|versionName *= *"([^"]+)"

@@ -1,3 +1,12 @@
-keystore.p12
-config.yml
-tmp/
+# Local F-Droid settings and signing material
+/config.yml
+/keystore.p12
+
+# Generated repository output and build state
+/archive/
+/repo/*
+!/repo/*.apk
+/site/
+/tmp/
+/build/
+/.venv/

@@ -1,0 +1,17 @@
+# Public F-Droid repository settings. Copy to config.yml for local use.
+repo_url: https://xxxb-g.github.io/xxxb_F-Droid/repo
+repo_name: xxxb's F-Droid Repo
+repo_description: >-
+  Freie Android-Apps, deren Entwickler direkt für die veröffentlichten APKs
+  verantwortlich sind.
+
+archive_url: https://xxxb-g.github.io/xxxb_F-Droid/archive
+archive_name: xxxb's F-Droid Repo Archive
+archive_description: Ältere Versionen der Apps in diesem Repository.
+archive_older: 3
+
+repo_keyalias: repo
+keystore: keystore.p12
+keystorepass: {env: FDROID_KEYSTORE_PASSWORD}
+keypass: {env: FDROID_KEY_PASSWORD}
+

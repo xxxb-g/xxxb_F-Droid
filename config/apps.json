@@ -1,0 +1,9 @@
+[
+  {
+    "appid": "xxxb.xxxb.pirna800",
+    "repository": "xxxb-g/Pirna800Android",
+    "release_tag": "v{version}",
+    "apk_pattern": "*.apk",
+    "fastlane_path": "fastlane/metadata/android"
+  }
+]
